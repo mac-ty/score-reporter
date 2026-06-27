@@ -21,9 +21,6 @@ class Student {
 const s1 = new Student("Ama", 73);
 const s2 = new Student("Theodore", 89);
 const s3 = new Student("Henry", 24);
-// console.log(s1.name + " got " + s1.getGrade());
-// console.log(s2.name + " got " + s2.getGrade());
-// console.log(s3.name + " got " + s3.getGrade());
 
 const students = [s1, s2, s3];
 
