@@ -6,10 +6,25 @@ let highest = 0;
 for (let i = 0; i < scores.length; i++) {
     if (!(scores[i] >= 0 && scores[i] <= 100)) continue;
 
-    if (scores[i] >= 80 && scores[i] <= 100) grades[i] = "A";
-    else if (scores[i] >= 70 && scores[i] <= 79) grades[i] = "B";
-    else if (scores[i] >= 60 && scores[i] <= 69) grades[i] = "C";
-    else grades[i] = "F";
+    switch (true) {
+        case (scores[i] >= 80):
+            grades[i] = "A";
+            break;
+        case (scores[i] >= 70):
+            grades[i] = "B";
+            break;
+        case (scores[i] >= 60):
+            grades[i] = "C";
+            break;
+        default:
+            grades[i] = "F";
+            break;
+    }
+
+    // if (scores[i] >= 80 && scores[i] <= 100) grades[i] = "A";
+    // else if (scores[i] >= 70 && scores[i] <= 79) grades[i] = "B";
+    // else if (scores[i] >= 60 && scores[i] <= 69) grades[i] = "C";
+    // else grades[i] = "F";
 
     console.log("Score " + scores[i] + " -> Grade " + grades[i]);
     if (scores[i] >= 60) passed++;
