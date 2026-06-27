@@ -20,12 +20,6 @@ for (let i = 0; i < scores.length; i++) {
             grades[i] = "F";
             break;
     }
-
-    // if (scores[i] >= 80 && scores[i] <= 100) grades[i] = "A";
-    // else if (scores[i] >= 70 && scores[i] <= 79) grades[i] = "B";
-    // else if (scores[i] >= 60 && scores[i] <= 69) grades[i] = "C";
-    // else grades[i] = "F";
-
     console.log("Score " + scores[i] + " -> Grade " + grades[i]);
     if (scores[i] >= 60) passed++;
 
